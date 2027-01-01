@@ -1,0 +1,1 @@
+Add genuine screenshots here after running the test profile and reviewing its configuration. Suggested filenames: `test_environment_run.png`, `environment_configuration.png`. Do not use mock screenshots as execution evidence.

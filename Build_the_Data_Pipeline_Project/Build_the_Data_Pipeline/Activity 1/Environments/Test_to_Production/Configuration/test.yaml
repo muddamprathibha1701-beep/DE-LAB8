@@ -1,0 +1,10 @@
+environment: test
+input_path: Activity 2/Production_Pipeline/data/raw_test.csv
+output_path: Activity 2/Production_Pipeline/Output/test/cleaned_data.csv
+log_path: Activity 2/Production_Pipeline/Test_Logs/test_pipeline.log
+reject_path: Activity 2/Production_Pipeline/Output/test/rejected_records.csv
+min_age: 16
+max_age: 100
+min_score: 0
+max_score: 100
+fail_on_rejected: false

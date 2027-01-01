@@ -1,0 +1,7 @@
+record_id,name,age,score,department,email
+1,Asha,20,88,Data Science,asha@example.com
+2,Ravi,21,76,Computer Science,ravi@example.com
+3,Mina,,91,Information Technology,mina@example.com
+4, Kiran ,22,105,data science,kiran@example.com
+4, Kiran ,22,105,data science,kiran@example.com
+5,John,150,65,IT,john_at_example.com
